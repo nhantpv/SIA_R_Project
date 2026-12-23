@@ -1,0 +1,18 @@
+daily.csv        657 rows
+days.csv         126 rows
+effects.csv      208 rows
+stations.csv    1275 rows
+hot_days.csv     180 rows
+        group      slope       red    error
+       <char>      <num>     <num>    <num>
+1:      Metro -0.3024821 -10.01053 3.066761
+2: RER (RATP) -0.1108079 -14.52416 3.367048
+3:       SNCF -0.5888627 -14.12231 3.783323
+4:  Amethyste -1.2815614 -12.57697 4.304068
+5:     Navigo -0.3170137 -12.60994 3.112150
+6: All riders -0.3288293 -11.82426 2.447792
+scenario.csv       6 rows
+normal_level.csv    30 rows
+confirm.csv       24 rows
+prediction.csv     4 rows
+without_closed.csv   212 rows

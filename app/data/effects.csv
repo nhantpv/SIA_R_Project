@@ -1,0 +1,209 @@
+year,series,effect,trend,pct,lo,hi
+2025,All riders,"hot, no red alert",FALSE,-0.5258,-4.0973,3.1788
+2025,All riders,red alert,FALSE,-14.4563,-19.423,-9.1833
+2025,All riders,red minus hot,FALSE,-14.0041,-19.2859,-8.3768
+2025,All riders,after,FALSE,-4.0588,-9.7711,2.0151
+2025,Navigo,"hot, no red alert",FALSE,0.4589,-3.327,4.393
+2025,Navigo,red alert,FALSE,-14.4753,-19.5124,-9.1229
+2025,Navigo,red minus hot,FALSE,-14.8659,-20.1699,-9.2096
+2025,Navigo,after,FALSE,-2.2519,-8.1554,4.0311
+2025,Imagine R,"hot, no red alert",FALSE,-10.9876,-17.8936,-3.5007
+2025,Imagine R,red alert,FALSE,-26.3678,-37.7028,-12.9703
+2025,Imagine R,red minus hot,FALSE,-17.2787,-30.7078,-1.247
+2025,Imagine R,after,FALSE,-18.4201,-31.2808,-3.1525
+2025,Amethyste,"hot, no red alert",FALSE,-7.3553,-13.0444,-1.294
+2025,Amethyste,red alert,FALSE,-25.729,-32.7881,-17.9286
+2025,Amethyste,red minus hot,FALSE,-19.8325,-27.8831,-10.883
+2025,Amethyste,after,FALSE,-5.6185,-14.8126,4.5679
+2025,Solidarite,"hot, no red alert",FALSE,-4.7282,-10.5699,1.495
+2025,Solidarite,red alert,FALSE,-24.7774,-33.7308,-14.6142
+2025,Solidarite,red minus hot,FALSE,-21.0441,-30.9662,-9.696
+2025,Solidarite,after,FALSE,-9.3595,-20.4133,3.2296
+2025,Short tickets,"hot, no red alert",FALSE,11.8908,3.9509,20.4371
+2025,Short tickets,red alert,FALSE,8.6923,-8.977,29.7915
+2025,Short tickets,red minus hot,FALSE,-2.8586,-19.5071,17.2334
+2025,Short tickets,after,FALSE,9.5569,-8.6793,31.4347
+2025,Metro,"hot, no red alert",FALSE,0.0437,-3.368,3.5759
+2025,Metro,red alert,FALSE,-12.3192,-17.3933,-6.9334
+2025,Metro,red minus hot,FALSE,-12.3575,-17.7227,-6.6424
+2025,Metro,after,FALSE,-5.5022,-11.1101,0.4594
+2025,RER (RATP),"hot, no red alert",FALSE,-0.4888,-4.3048,3.4794
+2025,RER (RATP),red alert,FALSE,-14.8131,-19.8182,-9.4956
+2025,RER (RATP),red minus hot,FALSE,-14.3947,-19.715,-8.7217
+2025,RER (RATP),after,FALSE,0.622,-5.4403,7.0731
+2025,SNCF,"hot, no red alert",FALSE,-1.9905,-6.3952,2.6215
+2025,SNCF,red alert,FALSE,-19.2728,-25.1245,-12.9639
+2025,SNCF,red minus hot,FALSE,-17.6333,-23.9462,-10.7964
+2025,SNCF,after,FALSE,-4.2429,-11.3593,3.4448
+2025,All riders,"hot, no red alert",TRUE,0.3264,-2.9853,3.7511
+2025,All riders,red alert,TRUE,-13.2809,-18.7072,-7.4925
+2025,All riders,red minus hot,TRUE,-13.563,-18.9103,-7.8631
+2025,All riders,after,TRUE,-2.8865,-9.0051,3.6436
+2025,Navigo,"hot, no red alert",TRUE,0.6625,-2.9738,4.4351
+2025,Navigo,red alert,TRUE,-14.1977,-19.7744,-8.2334
+2025,Navigo,red minus hot,TRUE,-14.7625,-20.2397,-8.9091
+2025,Navigo,after,TRUE,-1.9696,-8.385,4.895
+2025,Imagine R,"hot, no red alert",TRUE,-1.9301,-5.9192,2.2281
+2025,Imagine R,red alert,TRUE,-14.02,-20.2655,-7.2852
+2025,Imagine R,red minus hot,TRUE,-12.3278,-18.6244,-5.5439
+2025,Imagine R,after,TRUE,-6.3502,-13.1996,1.0397
+2025,Amethyste,"hot, no red alert",TRUE,-3.4557,-7.9413,1.2485
+2025,Amethyste,red alert,TRUE,-20.6647,-27.0628,-13.7053
+2025,Amethyste,red minus hot,TRUE,-17.825,-24.3777,-10.7045
+2025,Amethyste,after,TRUE,0.0883,-8.0387,8.9335
+2025,Solidarite,"hot, no red alert",TRUE,0.4021,-4.8629,5.9585
+2025,Solidarite,red alert,TRUE,-18.1929,-26.4576,-8.9994
+2025,Solidarite,red minus hot,TRUE,-18.5205,-26.6607,-9.4768
+2025,Solidarite,after,TRUE,-2.3311,-12.265,8.7276
+2025,Short tickets,"hot, no red alert",TRUE,1.6436,-2.9667,6.473
+2025,Short tickets,red alert,TRUE,-6.79,-15.8795,3.2816
+2025,Short tickets,red minus hot,TRUE,-8.2973,-17.1403,1.4895
+2025,Short tickets,after,TRUE,-4.4471,-13.8282,5.9553
+2025,Metro,"hot, no red alert",TRUE,0.53,-2.8907,4.0711
+2025,Metro,red alert,TRUE,-11.6364,-17.2423,-5.6508
+2025,Metro,red minus hot,TRUE,-12.1022,-17.6153,-6.2202
+2025,Metro,after,TRUE,-4.8476,-10.9258,1.6454
+2025,RER (RATP),"hot, no red alert",TRUE,0.2281,-3.258,3.8397
+2025,RER (RATP),red alert,TRUE,-13.8292,-19.3285,-7.955
+2025,RER (RATP),red minus hot,TRUE,-14.0253,-19.4499,-8.2354
+2025,RER (RATP),after,TRUE,1.6557,-4.8766,8.6366
+2025,SNCF,"hot, no red alert",TRUE,-0.103,-3.858,3.7987
+2025,SNCF,red alert,TRUE,-16.7712,-22.899,-10.1565
+2025,SNCF,red minus hot,TRUE,-16.6854,-22.7503,-10.1443
+2025,SNCF,after,TRUE,-1.6064,-8.9004,6.2716
+2025,SNCF vs Metro,"hot, no red alert",FALSE,-2.0333,-3.6575,-0.3818
+2025,SNCF vs Metro,red alert,FALSE,-7.9306,-11.4486,-4.2729
+2025,SNCF vs Metro,red minus hot,FALSE,-6.0197,-9.8207,-2.0585
+2025,SNCF vs Metro,after,FALSE,1.3327,-2.6389,5.4663
+2025,Amethyste vs Navigo,"hot, no red alert",FALSE,-7.7785,-10.7635,-4.6936
+2025,Amethyste vs Navigo,red alert,FALSE,-13.1585,-19.3687,-6.4699
+2025,Amethyste vs Navigo,red minus hot,FALSE,-5.8338,-12.9542,1.8692
+2025,Amethyste vs Navigo,after,FALSE,-3.4442,-10.5236,4.1954
+2025,Solidarite vs Navigo,"hot, no red alert",FALSE,-5.1634,-9.1061,-1.0497
+2025,Solidarite vs Navigo,red alert,FALSE,-12.0457,-20.6023,-2.567
+2025,Solidarite vs Navigo,red minus hot,FALSE,-7.257,-16.7894,3.3673
+2025,Solidarite vs Navigo,after,FALSE,-7.2714,-16.517,2.9982
+2025,Imagine R vs Navigo,"hot, no red alert",FALSE,-11.3942,-17.0426,-5.3611
+2025,Imagine R vs Navigo,red alert,FALSE,-13.9053,-26.5445,0.9087
+2025,Imagine R vs Navigo,red minus hot,FALSE,-2.8341,-17.8806,14.9694
+2025,Imagine R vs Navigo,after,FALSE,-16.5407,-29.0892,-1.7716
+2025,SNCF vs Metro,"hot, no red alert",TRUE,-0.6296,-2.2412,1.0085
+2025,SNCF vs Metro,red alert,TRUE,-5.811,-9.0801,-2.4245
+2025,SNCF vs Metro,red minus hot,TRUE,-5.2143,-8.4662,-1.8468
+2025,SNCF vs Metro,after,TRUE,3.4063,-0.2078,7.1513
+2025,Amethyste vs Navigo,"hot, no red alert",TRUE,-4.0911,-6.4235,-1.7004
+2025,Amethyste vs Navigo,red alert,TRUE,-7.537,-11.6549,-3.2273
+2025,Amethyste vs Navigo,red minus hot,TRUE,-3.593,-7.8373,0.8468
+2025,Amethyste vs Navigo,after,TRUE,2.0993,-2.4795,6.8929
+2025,Solidarite vs Navigo,"hot, no red alert",TRUE,-0.2587,-3.8815,3.5007
+2025,Solidarite vs Navigo,red alert,TRUE,-4.6562,-11.2367,2.4121
+2025,Solidarite vs Navigo,red minus hot,TRUE,-4.4089,-10.9319,2.5917
+2025,Solidarite vs Navigo,after,TRUE,-0.3687,-7.2925,7.0721
+2025,Imagine R vs Navigo,"hot, no red alert",TRUE,-2.5756,-5.6066,0.5528
+2025,Imagine R vs Navigo,red alert,TRUE,0.2072,-5.5558,6.3219
+2025,Imagine R vs Navigo,red minus hot,TRUE,2.8564,-2.9918,9.057
+2025,Imagine R vs Navigo,after,TRUE,-4.4686,-10.0008,1.4036
+2026,All riders,"hot, no red alert",FALSE,-0.7965,-3.4447,1.9242
+2026,All riders,red alert,FALSE,-13.0807,-15.7263,-10.352
+2026,All riders,red minus hot,FALSE,-12.3828,-15.5203,-9.1287
+2026,All riders,after,FALSE,-1.3386,-4.2207,1.6303
+2026,Navigo,"hot, no red alert",FALSE,-1.278,-5.1056,2.7039
+2026,Navigo,red alert,FALSE,-11.5683,-14.0817,-8.9812
+2026,Navigo,red minus hot,FALSE,-10.4235,-13.8043,-6.91
+2026,Navigo,after,FALSE,0.2867,-4.0181,4.7845
+2026,Imagine R,"hot, no red alert",FALSE,-4.1422,-9.6639,1.717
+2026,Imagine R,red alert,FALSE,-24.2943,-28.2446,-20.1266
+2026,Imagine R,red minus hot,FALSE,-21.0229,-25.8767,-15.8513
+2026,Imagine R,after,FALSE,-14.6682,-21.3499,-7.4188
+2026,Amethyste,"hot, no red alert",FALSE,-8.2864,-11.2176,-5.2584
+2026,Amethyste,red alert,FALSE,-22.1419,-24.2462,-19.9792
+2026,Amethyste,red minus hot,FALSE,-15.1074,-18.0851,-12.0214
+2026,Amethyste,after,FALSE,-3.4228,-7.3661,0.6885
+2026,Solidarite,"hot, no red alert",FALSE,-1.6356,-5.6975,2.6014
+2026,Solidarite,red alert,FALSE,-9.8109,-13.3918,-6.082
+2026,Solidarite,red minus hot,FALSE,-8.3113,-12.6042,-3.8076
+2026,Solidarite,after,FALSE,-0.3922,-6.3469,5.9412
+2026,Short tickets,"hot, no red alert",FALSE,5.3932,0.091,10.9763
+2026,Short tickets,red alert,FALSE,-7.0284,-14.8219,1.4781
+2026,Short tickets,red minus hot,FALSE,-11.7859,-19.1093,-3.7995
+2026,Short tickets,after,FALSE,6.6748,-1.4224,15.4371
+2026,Metro,"hot, no red alert",FALSE,0.0471,-2.3553,2.5086
+2026,Metro,red alert,FALSE,-10.6501,-13.2115,-8.0131
+2026,Metro,red minus hot,FALSE,-10.6922,-13.4857,-7.8086
+2026,Metro,after,FALSE,-0.0967,-2.9666,2.858
+2026,RER (RATP),"hot, no red alert",FALSE,-0.5344,-4.1047,3.1688
+2026,RER (RATP),red alert,FALSE,-14.5888,-17.9096,-11.1337
+2026,RER (RATP),red minus hot,FALSE,-14.1299,-18.2343,-9.8194
+2026,RER (RATP),after,FALSE,-1.7787,-5.7569,2.3675
+2026,SNCF,"hot, no red alert",FALSE,-2.954,-6.114,0.3123
+2026,SNCF,red alert,FALSE,-17.4705,-20.1288,-14.7237
+2026,SNCF,red minus hot,FALSE,-14.9583,-18.5629,-11.1942
+2026,SNCF,after,FALSE,-3.6208,-6.736,-0.4016
+2026,All riders,"hot, no red alert",TRUE,-1.6867,-3.8275,0.5018
+2026,All riders,red alert,TRUE,-15.3089,-18.0815,-12.4425
+2026,All riders,red minus hot,TRUE,-13.8559,-16.9118,-10.6876
+2026,All riders,after,TRUE,-4.6078,-7.6884,-1.4245
+2026,Navigo,"hot, no red alert",TRUE,-3.1976,-4.9344,-1.4289
+2026,Navigo,red alert,TRUE,-16.4324,-18.9785,-13.8062
+2026,Navigo,red minus hot,TRUE,-13.672,-16.612,-10.6283
+2026,Navigo,after,TRUE,-6.8115,-9.9221,-3.5935
+2026,Imagine R,"hot, no red alert",TRUE,-0.2292,-3.5763,3.2341
+2026,Imagine R,red alert,TRUE,-15.0441,-18.3772,-11.5749
+2026,Imagine R,red minus hot,TRUE,-14.8489,-18.8381,-10.6637
+2026,Imagine R,after,TRUE,-0.9001,-6.1416,4.6342
+2026,Amethyste,"hot, no red alert",TRUE,-8.2817,-11.2057,-5.2615
+2026,Amethyste,red alert,TRUE,-22.1305,-25.4902,-18.6194
+2026,Amethyste,red minus hot,TRUE,-15.0993,-19.215,-10.7738
+2026,Amethyste,after,TRUE,-3.4044,-8.6064,2.0937
+2026,Solidarite,"hot, no red alert",TRUE,-0.6684,-5.3574,4.2529
+2026,Solidarite,red alert,TRUE,-7.2322,-13.349,-0.6837
+2026,Solidarite,red minus hot,TRUE,-6.608,-11.6658,-1.2606
+2026,Solidarite,after,TRUE,3.3189,-5.4709,12.9262
+2026,Short tickets,"hot, no red alert",TRUE,2.2978,-1.5137,6.2569
+2026,Short tickets,red alert,TRUE,-14.6803,-21.8144,-6.8951
+2026,Short tickets,red minus hot,TRUE,-16.5967,-22.8529,-9.8332
+2026,Short tickets,after,TRUE,-4.5751,-11.5854,2.9911
+2026,Metro,"hot, no red alert",TRUE,-0.9598,-2.8415,0.9585
+2026,Metro,red alert,TRUE,-13.2166,-15.8201,-10.5325
+2026,Metro,red minus hot,TRUE,-12.3756,-14.9589,-9.7138
+2026,Metro,after,TRUE,-3.8042,-6.6522,-0.8692
+2026,RER (RATP),"hot, no red alert",TRUE,-1.6768,-4.5647,1.2986
+2026,RER (RATP),red alert,TRUE,-17.3846,-20.9963,-13.6079
+2026,RER (RATP),red minus hot,TRUE,-15.9757,-19.9748,-11.7769
+2026,RER (RATP),after,TRUE,-5.9301,-10.2773,-1.3723
+2026,SNCF,"hot, no red alert",TRUE,-3.4291,-6.3768,-0.3887
+2026,SNCF,red alert,TRUE,-18.6293,-21.787,-15.344
+2026,SNCF,red minus hot,TRUE,-15.7399,-19.7173,-11.5653
+2026,SNCF,after,TRUE,-5.373,-9.2645,-1.3146
+2026,SNCF vs Metro,"hot, no red alert",FALSE,-2.9997,-4.9839,-0.9741
+2026,SNCF vs Metro,red alert,FALSE,-7.6333,-9.0041,-6.2418
+2026,SNCF vs Metro,red minus hot,FALSE,-4.7769,-6.8739,-2.6326
+2026,SNCF vs Metro,after,FALSE,-3.5275,-5.6975,-1.3075
+2026,Amethyste vs Navigo,"hot, no red alert",FALSE,-7.0991,-10.4275,-3.647
+2026,Amethyste vs Navigo,red alert,FALSE,-11.9569,-15.1078,-8.689
+2026,Amethyste vs Navigo,red minus hot,FALSE,-5.229,-9.23,-1.0516
+2026,Amethyste vs Navigo,after,FALSE,-3.6988,-8.8935,1.792
+2026,Solidarite vs Navigo,"hot, no red alert",FALSE,-0.3622,-5.3824,4.9244
+2026,Solidarite vs Navigo,red alert,FALSE,1.9872,-3.0961,7.3372
+2026,Solidarite vs Navigo,red minus hot,FALSE,2.3579,-3.6525,8.7432
+2026,Solidarite vs Navigo,after,FALSE,-0.6769,-8.1106,7.3582
+2026,Imagine R vs Navigo,"hot, no red alert",FALSE,-2.9013,-11.2395,6.2202
+2026,Imagine R vs Navigo,red alert,FALSE,-14.3908,-20.6031,-7.6924
+2026,Imagine R vs Navigo,red minus hot,FALSE,-11.8328,-19.3539,-3.6104
+2026,Imagine R vs Navigo,after,FALSE,-14.9121,-24.1269,-4.5781
+2026,SNCF vs Metro,"hot, no red alert",TRUE,-2.4933,-4.5692,-0.3723
+2026,SNCF vs Metro,red alert,TRUE,-6.237,-8.0577,-4.3803
+2026,SNCF vs Metro,red minus hot,TRUE,-3.8394,-6.6107,-0.9859
+2026,SNCF vs Metro,after,TRUE,-1.6309,-4.297,1.1095
+2026,Amethyste vs Navigo,"hot, no red alert",TRUE,-5.2521,-7.9722,-2.4516
+2026,Amethyste vs Navigo,red alert,TRUE,-6.8186,-10.4478,-3.0424
+2026,Amethyste vs Navigo,red minus hot,TRUE,-1.6533,-5.3435,2.1807
+2026,Amethyste vs Navigo,after,TRUE,3.6562,-2.0177,9.6586
+2026,Solidarite vs Navigo,"hot, no red alert",TRUE,2.6127,-1.7539,7.1734
+2026,Solidarite vs Navigo,red alert,TRUE,11.0092,4.3161,18.1317
+2026,Solidarite vs Navigo,red minus hot,TRUE,8.1827,2.8019,13.8451
+2026,Solidarite vs Navigo,after,TRUE,10.871,2.6829,19.7119
+2026,Imagine R vs Navigo,"hot, no red alert",TRUE,3.0664,0.5416,5.6546
+2026,Imagine R vs Navigo,red alert,TRUE,1.6612,-1.9986,5.4577
+2026,Imagine R vs Navigo,red minus hot,TRUE,-1.3634,-4.8975,2.3021
+2026,Imagine R vs Navigo,after,TRUE,6.3436,0.7529,12.2445

@@ -1,0 +1,86 @@
+
+== 2019 
+cool      8 days, 24.4 to 27.8 C: 08/07 09/07 12/07 15/07 16/07 18/07 30/07 31/07
+between   4 days, 28.5 to 29.5 C: 10/07 11/07 17/07 19/07
+hot       2 days, 30.2 to 33.0 C: 22/07 26/07
+very hot  2 days, 37.6 to 39.5 C: 23/07 24/07
+red       1 days, 42.6 to 42.6 C: 25/07
+after     1 days, 29.4 to 29.4 C: 29/07
+Key: <kind, group>
+       kind         group after between  cool   hot   red very hot
+     <char>        <char> <num>   <num> <num> <num> <num>    <num>
+ 1: network         Metro -13.6     9.5  -1.4  -7.5 -15.1     -0.1
+ 2: network    RER (RATP) -16.4    10.7  -0.9 -13.3 -16.1     -2.1
+ 3: network          SNCF  -7.5     4.4   1.6  -8.6 -23.8     -8.2
+ 4: network    Tram-train -11.8     6.2  -0.7 -13.7 -29.1    -18.3
+ 5:  ticket     Amethyste  -9.5     5.3  -0.8 -10.8 -31.7    -13.1
+ 6:  ticket     Imagine R -19.3    12.7   0.2 -16.8 -24.1     -6.2
+ 7:  ticket        Navigo -12.8     8.7  -0.9  -8.0 -15.6     -1.2
+ 8:  ticket Short tickets -14.5     9.8  -0.3 -13.3 -32.1    -12.6
+ 9:  ticket    Solidarite  -6.6     3.9  -0.5  -5.1 -16.6     -4.2
+10:  ticket     Undefined  -8.1     5.6   1.0  -8.4 -16.3     -4.4
+11:   total    All riders -12.9     8.5  -0.7  -8.9 -17.1     -2.4
+
+== 2022 
+hot       3 days, 30.8 to 36.6 C: 11/07 12/07 13/07
+very hot  2 days, 38.5 to 40.5 C: 18/07 19/07
+cool      7 days, 22.8 to 27.8 C: 20/07 21/07 22/07 25/07 26/07 27/07 28/07
+between   1 days, 29.8 to 29.8 C: 29/07
+Key: <kind, group>
+       kind         group between  cool   hot very hot
+     <char>        <char>   <num> <num> <num>    <num>
+ 1: network         Metro    -6.5     0   8.1     -1.0
+ 2: network    RER (RATP)     0.9     0  14.3     -0.2
+ 3: network          SNCF    -1.7     0  14.1     -5.8
+ 4: network    Tram-train    -2.1     0  10.2     -5.7
+ 5:  ticket     Amethyste     1.3     0   4.3    -12.4
+ 6:  ticket     Imagine R    -0.5     0  15.1     -4.8
+ 7:  ticket        Navigo    -6.1     0   9.8     -0.7
+ 8:  ticket Short tickets    -9.1     0  19.5      0.3
+ 9:  ticket    Solidarite     0.5     0   5.8     -2.5
+10:  ticket     Undefined    -2.3     0   8.2     -0.7
+11:   total    All riders    -4.1     0  10.6     -1.9
+
+== 2025 
+cool     24 days, 17.5 to 27.6 C: 28/04 29/04 12/05 13/05 14/05 15/05 16/05 19/05 20/05 21/05 22/05 23/05 26/05 27/05 28/05 02/06 03/06 06/06 10/06 16/06 23/06 26/06 27/06 03/07
+between   3 days, 28.7 to 29.6 C: 30/04 17/06 18/06
+hot       7 days, 30.5 to 36.5 C: 12/06 13/06 19/06 24/06 25/06 30/06 02/07
+red       1 days, 38.1 to 38.1 C: 01/07
+after     1 days, 28.2 to 28.2 C: 04/07
+Key: <kind, group>
+       kind         group after between  cool   hot   red
+     <char>        <char> <num>   <num> <num> <num> <num>
+ 1: network         Metro  -6.1     2.8  -0.2  -0.2 -11.8
+ 2: network    RER (RATP)  -1.3     3.6  -0.4  -0.8 -14.3
+ 3: network          SNCF  -5.2     1.6  -0.5  -2.4 -19.1
+ 4: network    Tram-train  -5.5     4.1  -1.1  -2.5 -23.2
+ 5:  ticket     Amethyste  -5.5    -1.1  -0.2  -7.3 -25.9
+ 6:  ticket     Imagine R -17.5    -0.8  -0.7 -11.3 -26.6
+ 7:  ticket        Navigo  -2.9     1.6  -0.3  -0.1 -14.1
+ 8:  ticket Short tickets   8.5     7.2   0.0  10.9   8.7
+ 9:  ticket    Solidarite -11.0    -0.8  -1.4  -6.3 -25.0
+10:  ticket     Undefined  -1.9     3.7  -0.1   1.5  -8.0
+11:   total    All riders  -5.0     2.4  -0.4  -1.0 -13.9
+stations kept: 646  with coordinates: 641  median drop, red alert: -17 %  quartiles: -23.1 -11.8  no data on red days: 2 
+
+== 2026 
+cool     20 days, 14.5 to 26.3 C: 04/05 05/05 06/05 07/05 11/05 12/05 13/05 18/05 19/05 20/05 21/05 01/06 02/06 03/06 04/06 05/06 08/06 09/06 11/06 12/06
+between   3 days, 28.6 to 29.4 C: 22/05 15/06 16/06
+hot       7 days, 32.7 to 36.9 C: 26/05 27/05 28/05 29/05 17/06 18/06 19/06
+red       5 days, 37.3 to 40.6 C: 22/06 23/06 24/06 25/06 26/06
+after     2 days, 28.5 to 29.3 C: 29/06 30/06
+Key: <kind, group>
+       kind         group after between  cool   hot   red
+     <char>        <char> <num>   <num> <num> <num> <num>
+ 1: network         Metro   0.3     0.4   0.1  -0.2 -10.6
+ 2: network    RER (RATP)  -1.5     2.8   0.0  -0.9 -14.7
+ 3: network          SNCF  -3.4     1.5  -0.1  -3.2 -17.6
+ 4: network    Tram-train -15.3    -0.3  -0.4  -3.2 -18.1
+ 5:  ticket     Amethyste  -3.3    -0.6  -0.2  -8.8 -22.4
+ 6:  ticket     Imagine R -16.6    -2.6  -1.4  -4.4 -25.0
+ 7:  ticket        Navigo   0.1     1.0  -0.3  -1.8 -11.9
+ 8:  ticket Short tickets  11.3     4.8   2.0   5.0  -5.5
+ 9:  ticket    Solidarite  -1.4     1.3  -1.1  -2.6 -10.8
+10:  ticket     Undefined  -2.4     3.4  -0.3  -1.3 -17.3
+11:   total    All riders  -1.4     0.8  -0.2  -1.2 -13.3
+stations kept: 645  with coordinates: 645  median drop, red alert: -16.2 %  quartiles: -22.5 -10.9  no data on red days: 0 

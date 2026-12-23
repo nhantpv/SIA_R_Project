@@ -1,0 +1,46 @@
+== 2019  stations closed on some day: 19  share of riders: 1.3 %
+== 2022  stations closed on some day: 8  share of riders: 1 %
+== 2025  stations closed on some day: 37  share of riders: 5.1 %
+days used: 33 
+== 2026  stations closed on some day: 28  share of riders: 2 %
+days used: 34 
+
+Without closed stations: effect in % [95% CI], no trend | with trend
+2025 All riders, hot, no red alert: -0.3 [-3.3; 2.7] | 0.2 [-2.4; 3.0]
+2025 All riders, red alert: -13.4 [-17.9; -8.7] | -12.6 [-17.5; -7.4]
+2025 All riders, red minus hot: -13.1 [-17.9; -8.1] | -12.8 [-17.7; -7.7]
+2025 Short tickets, hot, no red alert: 12.0 [3.9; 20.7] | 1.4 [-3.0; 6.0]
+2025 Short tickets, red alert: 9.8 [-8.3; 31.5] | -6.4 [-15.1; 3.3]
+2025 Short tickets, red minus hot: -2.0 [-19.0; 18.7] | -7.6 [-16.2; 1.8]
+2025 Metro, hot, no red alert: 0.3 [-2.4; 3.1] | 0.4 [-2.1; 3.1]
+2025 Metro, red alert: -10.6 [-15.0; -5.8] | -10.4 [-15.3; -5.1]
+2025 Metro, red minus hot: -10.8 [-15.6; -5.9] | -10.8 [-15.7; -5.6]
+2025 SNCF, hot, no red alert: -2.0 [-5.9; 2.0] | -0.4 [-3.7; 3.1]
+2025 SNCF, red alert: -19.1 [-24.4; -13.4] | -16.9 [-22.5; -10.9]
+2025 SNCF, red minus hot: -17.4 [-23.2; -11.2] | -16.6 [-22.1; -10.6]
+2025 SNCF vs Metro, hot, no red alert: -2.3 [-4.4; -0.2] | -0.8 [-2.7; 1.1]
+2025 SNCF vs Metro, red alert: -9.6 [-13.3; -5.7] | -7.2 [-10.7; -3.7]
+2025 SNCF vs Metro, red minus hot: -7.4 [-11.4; -3.2] | -6.5 [-9.9; -3.0]
+2025 Amethyste vs Navigo, hot, no red alert: -7.6 [-10.4; -4.7] | -3.9 [-6.2; -1.6]
+2025 Amethyste vs Navigo, red alert: -12.2 [-18.4; -5.7] | -6.7 [-10.6; -2.5]
+2025 Amethyste vs Navigo, red minus hot: -5.1 [-12.1; 2.5] | -2.8 [-6.9; 1.5]
+2026 All riders, hot, no red alert: -0.9 [-3.6; 1.9] | -1.7 [-3.9; 0.5]
+2026 All riders, red alert: -13.1 [-15.8; -10.4] | -15.3 [-18.1; -12.4]
+2026 All riders, red minus hot: -12.4 [-15.5; -9.1] | -13.8 [-16.9; -10.6]
+2026 Short tickets, hot, no red alert: 5.3 [-0.0; 11.0] | 2.3 [-1.6; 6.2]
+2026 Short tickets, red alert: -7.2 [-15.0; 1.3] | -14.8 [-21.9; -7.0]
+2026 Short tickets, red minus hot: -11.9 [-19.3; -3.9] | -16.7 [-23.0; -9.9]
+2026 Metro, hot, no red alert: -0.1 [-2.5; 2.5] | -1.0 [-2.9; 1.0]
+2026 Metro, red alert: -10.9 [-13.4; -8.3] | -13.2 [-15.8; -10.5]
+2026 Metro, red minus hot: -10.9 [-13.7; -8.0] | -12.4 [-15.0; -9.7]
+2026 SNCF, hot, no red alert: -2.9 [-6.2; 0.4] | -3.5 [-6.5; -0.5]
+2026 SNCF, red alert: -17.1 [-19.8; -14.4] | -18.6 [-21.7; -15.3]
+2026 SNCF, red minus hot: -14.6 [-18.3; -10.8] | -15.6 [-19.6; -11.4]
+2026 SNCF vs Metro, hot, no red alert: -2.9 [-4.9; -0.8] | -2.6 [-4.7; -0.4]
+2026 SNCF vs Metro, red alert: -7.0 [-8.3; -5.6] | -6.2 [-8.1; -4.3]
+2026 SNCF vs Metro, red minus hot: -4.2 [-6.4; -2.0] | -3.7 [-6.5; -0.8]
+2026 Amethyste vs Navigo, hot, no red alert: -7.2 [-10.7; -3.6] | -5.2 [-8.0; -2.4]
+2026 Amethyste vs Navigo, red alert: -12.3 [-15.6; -8.9] | -6.7 [-10.4; -2.8]
+2026 Amethyste vs Navigo, red minus hot: -5.5 [-9.7; -1.1] | -1.6 [-5.3; 2.3]
+July 2019 and 2022 All riders, very hot, no red alert: -5.1 [-11.8; 2.2] | -3.9 [-7.8; 0.2]
+July 2019 and 2022 All riders, red alert: -14.9 [-26.6; -1.3] | -12.5 [-16.6; -8.2]

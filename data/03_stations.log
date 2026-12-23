@@ -1,0 +1,6 @@
+geo_point_2d geo_shape id_gares id_gare_g nom_gares nom_so_gar nom_su_gar id_ref_zdc nom_zdc id_ref_zda nom_zda idrefliga idrefligc res_com indice_lig mode tertrain terrer termetro tertram terval exploitant idf principal date_mise x y picto nom_iv 
+stations: 999  missing coords: 0 
+stops without a match: 1  share of riders: 0.01 %
+     stop    zdc    name     n
+   <char> <char>  <char> <num>
+1:     ND   <NA> Inconnu 56040

@@ -1,0 +1,25 @@
+h,claim,year,trend,pct,lo,hi,verdict
+H1a,no clear drop on hot days without red alert,2026,FALSE,-0.796538246958456,-3.44466849772365,1.92421972633547,supported
+H1a,no clear drop on hot days without red alert,2026,TRUE,-1.686687375586,-3.82752004832196,0.501800973024769,supported
+H1a,no clear drop on hot days without red alert,2025,FALSE,-0.525764343929169,-4.09729417204626,3.17877346558955,supported
+H1a,no clear drop on hot days without red alert,2025,TRUE,0.326351215718113,-2.98534353367331,3.7510940602389,supported
+H1b,drop on red-alert days,2026,FALSE,-13.0806562454642,-15.7262770858642,-10.3519809322212,supported
+H1b,drop on red-alert days,2026,TRUE,-15.3088996073851,-18.081453434061,-12.4425079986189,supported
+H1b,drop on red-alert days,2025,FALSE,-14.4562710352901,-19.4230426737588,-9.18334710059088,supported
+H1b,drop on red-alert days,2025,TRUE,-13.2809182410718,-18.7071625278221,-7.49247566016582,supported
+H1c,red alert days lose more than hot days,2026,FALSE,-12.3827513490265,-15.5203167904576,-9.12865709823841,supported
+H1c,red alert days lose more than hot days,2026,TRUE,-13.8559182557911,-16.9118302319873,-10.6876124450413,supported
+H1c,red alert days lose more than hot days,2025,FALSE,-14.0041354421915,-19.2858699629191,-8.37677718080506,supported
+H1c,red alert days lose more than hot days,2025,TRUE,-13.5630064204488,-18.910268857242,-7.8631319430805,supported
+H2,SNCF loses more than metro when the alert turns red,2026,FALSE,-4.77686412623569,-6.87387615712001,-2.63263162405705,supported
+H2,SNCF loses more than metro when the alert turns red,2026,TRUE,-3.8394210909558,-6.61070917590068,-0.985896192967517,supported
+H2,SNCF loses more than metro when the alert turns red,2025,FALSE,-6.01970470822134,-9.8206787010662,-2.05852321895508,supported
+H2,SNCF loses more than metro when the alert turns red,2025,TRUE,-5.21425061810413,-8.46615119553171,-1.84682056711467,supported
+H3,older riders react before the red alert,2026,FALSE,-7.09910443112931,-10.4275410706746,-3.64698590771156,supported
+H3,older riders react before the red alert,2026,TRUE,-5.25211178551649,-7.97224411701809,-2.45157849421871,supported
+H3,older riders react before the red alert,2025,FALSE,-7.77848027727402,-10.7635226456787,-4.69358549195029,supported
+H3,older riders react before the red alert,2025,TRUE,-4.09106354418477,-6.42354706136714,-1.70044062133914,supported
+H6,the anti-pollution pass brings extra short-ticket riders,2026,FALSE,-7.02839101491311,-14.8218586301916,1.47814848117456,undecided
+H6,the anti-pollution pass brings extra short-ticket riders,2026,TRUE,-14.6802580591487,-21.814444635578,-6.89509934509026,undecided
+H6,the anti-pollution pass brings extra short-ticket riders,2025,FALSE,8.69225170653289,-8.97704086888398,29.7914910019412,not supported
+H6,the anti-pollution pass brings extra short-ticket riders,2025,TRUE,-6.79003237674109,-15.879505464093,3.28158568564343,not supported

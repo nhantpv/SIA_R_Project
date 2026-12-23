@@ -1,0 +1,124 @@
+== 2026
+columns: JOUR CODE_STIF_TRNS CODE_STIF_RES CODE_STIF_ARRET ID_ZDC LIBELLE_ARRET CATEGORIE_TITRE NB_VALD | station id column: ID_ZDC 
+rows: 464229  total: 579 350 789  days: 91  from 2026-04-01 to 2026-06-30  small counts: 0 
+duplicated keys: 0 
+      network CODE_STIF_TRNS         n stops
+       <char>         <char>     <num> <int>
+1:      Metro            100 331490364   321
+2:       SNCF            800 134862267   338
+3: RER (RATP)            810 108007205    91
+4:      Metro            760   1549954     1
+5: Tram-train            764   1504565    11
+6:      Metro            762    742858     1
+7:      Metro            761    611181     1
+8: Tram-train            800    582395     1
+                CATEGORIE_TITRE        ticket         n
+                         <char>        <char>     <num>
+1:               Forfait Navigo        Navigo 311857982
+2:              Forfaits courts Short tickets 106711325
+3:                    Imagine R     Imagine R  92028961
+4: Contrat Solidarité Transport    Solidarite  46448248
+5:                    Amethyste     Amethyste  10007261
+6:                   NON DEFINI     Undefined   6742774
+7:                Autres titres Short tickets   5554238
+rows without station id: 1151 
+saved 401878 rows, 763 stops in data/val_2026Q2.rds 
+
+== 2025
+
+-- 2025_T2_NB_FER.xlsx 
+columns: Date CODE_STIF_TRNS CODE_STIF_RES CODE_STIF_ARRET LIBELLE_ARRET ID_ZDC CATEGORIE_TITRE NB_VALD | station id column: ID_ZDC 
+rows: 474206  total: 553 162 808  days: 91  from 2025-04-01 to 2025-06-30  small counts: 0 
+duplicated keys: 2406 
+      network CODE_STIF_TRNS         n stops
+       <char>         <char>     <num> <int>
+1:      Metro            100 322163979   321
+2:       SNCF            800 119806262   346
+3: RER (RATP)            810 106694747    91
+4: Tram-train            800   2171563    25
+5:      Metro            760   1400965     1
+6:      Metro            762    518350     1
+7:      Metro            761    406942     1
+                CATEGORIE_TITRE        ticket         n
+                         <char>        <char>     <num>
+1:               Forfait Navigo        Navigo 286725973
+2:                    Imagine R     Imagine R  90714694
+3:              Forfaits courts Short tickets  87341941
+4: Contrat Solidarité Transport    Solidarite  63163839
+5:                    Amethyste     Amethyste  11047893
+6:                   NON DEFINI     Undefined   7540821
+7:                Autres titres Short tickets   6627647
+rows without station id: 1021 
+
+-- 2025_T3_NB_FER.xlsx 
+columns: JOUR CODE_STIF_TRNS CODE_STIF_RES CODE_STIF_ARRET ID_ZDC LIBELLE_ARRET CATEGORIE_TITRE NB_VALD | station id column: ID_ZDC 
+rows: 468226  total: 483 634 747  days: 92  from 2025-07-01 to 2025-09-30  small counts: 0 
+duplicated keys: 2473 
+      network CODE_STIF_TRNS         n stops
+       <char>         <char>     <num> <int>
+1:      Metro            100 276636723   322
+2:       SNCF            800 106185597   342
+3: RER (RATP)            810  96230544    91
+4: Tram-train            800   2238727    25
+5:      Metro            760   1407490     1
+6:      Metro            762    504601     1
+7:      Metro            761    431065     1
+                CATEGORIE_TITRE        ticket         n
+                         <char>        <char>     <num>
+1:               Forfait Navigo        Navigo 251434647
+2:              Forfaits courts Short tickets  90115054
+3:                    Imagine R     Imagine R  69114429
+4: Contrat Solidarité Transport    Solidarite  52913860
+5:                    Amethyste     Amethyste   9382161
+6:                   NON DEFINI     Undefined   6591009
+7:                Autres titres Short tickets   4083587
+rows without station id: 601 
+saved 431560 rows, 785 stops in data/val_2025.rds 
+
+== July 2019 
+columns: JOUR CODE_STIF_TRNS CODE_STIF_RES CODE_STIF_ARRET LIBELLE_ARRET ID_REFA_LDA CATEGORIE_TITRE NB_VALD | station id column: ID_REFA_LDA 
+rows: 165738  total: 143 408 643  days: 31  from 2019-07-01 to 2019-07-31  small counts: 0 
+duplicated keys: 0 
+      network CODE_STIF_TRNS        n stops
+       <char>         <char>    <num> <int>
+1:      Metro            100 84086167   300
+2:       SNCF            800 30504488   350
+3: RER (RATP)            810 28692328    91
+4: Tram-train            800   125660     3
+   CATEGORIE_TITRE        ticket         n
+            <char>        <char>     <num>
+1:          NAVIGO        Navigo 105395498
+2:       IMAGINE R     Imagine R  18097580
+3:             TST    Solidarite   8493041
+4:             FGT    Solidarite   5120841
+5:       AMETHYSTE     Amethyste   3492270
+6:               ?     Undefined   1819978
+7:     AUTRE TITRE Short tickets    756882
+8:     NAVIGO JOUR Short tickets    157863
+9:      NON DEFINI     Undefined     74690
+rows without station id: 0 
+saved 125822 rows, 744 stops in data/val_201907.rds 
+
+== July 2022 
+columns: JOUR CODE_STIF_TRNS CODE_STIF_RES CODE_STIF_ARRET LIBELLE_ARRET lda CATEGORIE_TITRE NB_VALD | station id column: lda 
+rows: 182635  total: 119 371 565  days: 31  from 2022-07-01 to 2022-07-31  small counts: 0 
+duplicated keys: 556 
+      network CODE_STIF_TRNS        n stops
+       <char>         <char>    <num> <int>
+1:      Metro            100 70551046   310
+2:       SNCF            800 24911631   346
+3: RER (RATP)            810 23731658    91
+4: Tram-train            800   177230     7
+   CATEGORIE_TITRE        ticket        n
+            <char>        <char>    <num>
+1:          NAVIGO        Navigo 65681500
+2:       IMAGINE R     Imagine R 23857114
+3:             TST    Solidarite  9678651
+4:     AUTRE TITRE Short tickets  6415230
+5:             FGT    Solidarite  4142075
+6:               ?     Undefined  3471560
+7:      NON DEFINI     Undefined  2890661
+8:       AMETHYSTE     Amethyste  2799305
+9:     NAVIGO JOUR Short tickets   435469
+rows without station id: 0 
+saved 131359 rows, 754 stops in data/val_202207.rds 
